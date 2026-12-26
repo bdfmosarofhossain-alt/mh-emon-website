@@ -2,7 +2,7 @@ MH EMON Personal Website
 ========================
 
 Files:
-- index.html : main website
+- index.html : <meta name="google-site-verification" content="_alSC983vGVRZu7FnWfEdPEbJDfPnWWouL7dFW3hGXI" /> website
 - profile.jpg: your supplied profile photo
 
 Preview:
